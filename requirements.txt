@@ -2,3 +2,6 @@ requests
 pandas
 google-cloud-bigquery
 pyarrow
+apache-airflow[gcp]==2.10.0
+
+# pip install -r requirements.txt --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-2.10.0/constraints-3.11.txt"
