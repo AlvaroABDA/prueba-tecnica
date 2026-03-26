@@ -1,0 +1,27 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Credenciales GCP
+*.json
+config/
+credentials/
+
+# Airflow
+airflow.db
+airflow.cfg
+logs/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
